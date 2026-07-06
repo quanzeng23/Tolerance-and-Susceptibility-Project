@@ -1,0 +1,217 @@
+Sample	Day	Treatment	Cultivar	PR2_Expression	Status
+E-M-1	0	Mock	Enterprise	0.715241507	Tolerant
+E-M-2	0	Mock	Enterprise	1.84939748	Tolerant
+E-M-3	0	Mock	Enterprise	0.435361011	Tolerant
+G-M-1	0	Mock	Gala	0.451999309	Susceptible
+G-M-2	0	Mock	Gala	1.612301387	Susceptible
+G-M-3	0	Mock	Gala	0.935699299	Susceptible
+I-M-1	0	Mock	Ida Red	0.135279005	Susceptible
+I-M-2	0	Mock	Ida Red	2.851015989	Susceptible
+I-M-3	0	Mock	Ida Red	0.013705006	Susceptible
+L-M-1	0	Mock	Liberty	0.278164153	Tolerant
+L-M-2	0	Mock	Liberty	1.700431288	Tolerant
+L-M-3	0	Mock	Liberty	1.02140456	Tolerant
+N-M-1	0	Mock	NY-35	0.970076559	Tolerant
+N-M-2	0	Mock	NY-35	0.831008924	Tolerant
+N-M-3	0	Mock	NY-35	1.198914518	Tolerant
+P-M-1	0	Mock	Pink Lady	0.20047932	Susceptible
+P-M-2	0	Mock	Pink Lady	2.723742209	Susceptible
+P-M-3	0	Mock	Pink Lady	0.075778471	Susceptible
+E-M-1	0	BP	Enterprise	1	Tolerant
+E-M-2	0	BP	Enterprise	1	Tolerant
+E-M-3	0	BP	Enterprise	1	Tolerant
+G-M-1	0	BP	Gala	1	Susceptible
+G-M-2	0	BP	Gala	1	Susceptible
+G-M-3	0	BP	Gala	1	Susceptible
+I-M-1	0	BP	Ida Red	1	Susceptible
+I-M-2	0	BP	Ida Red	1	Susceptible
+I-M-3	0	BP	Ida Red	1	Susceptible
+L-M-1	0	BP	Liberty	1	Tolerant
+L-M-2	0	BP	Liberty	1	Tolerant
+L-M-3	0	BP	Liberty	1	Tolerant
+N-M-1	0	BP	NY-35	1	Tolerant
+N-M-2	0	BP	NY-35	1	Tolerant
+N-M-3	0	BP	NY-35	1	Tolerant
+P-M-1	0	BP	Pink Lady	1	Susceptible
+P-M-2	0	BP	Pink Lady	1	Susceptible
+P-M-3	0	BP	Pink Lady	1	Susceptible
+E-M-1	0	ASM	Enterprise	1	Tolerant
+E-M-2	0	ASM	Enterprise	1	Tolerant
+E-M-3	0	ASM	Enterprise	1	Tolerant
+G-M-1	0	ASM	Gala	1	Susceptible
+G-M-2	0	ASM	Gala	1	Susceptible
+G-M-3	0	ASM	Gala	1	Susceptible
+I-M-1	0	ASM	Ida Red	1	Susceptible
+I-M-2	0	ASM	Ida Red	1	Susceptible
+I-M-3	0	ASM	Ida Red	1	Susceptible
+L-M-1	0	ASM	Liberty	1	Tolerant
+L-M-2	0	ASM	Liberty	1	Tolerant
+L-M-3	0	ASM	Liberty	1	Tolerant
+N-M-1	0	ASM	NY-35	1	Tolerant
+N-M-2	0	ASM	NY-35	1	Tolerant
+N-M-3	0	ASM	NY-35	1	Tolerant
+P-M-1	0	ASM	Pink Lady	1	Susceptible
+P-M-2	0	ASM	Pink Lady	1	Susceptible
+P-M-3	0	ASM	Pink Lady	1	Susceptible
+L-A-1	2	ASM	Liberty	3.958111222	Tolerant
+L-A-2	2	ASM	Liberty	3.860816007	Tolerant
+L-A-3	2	ASM	Liberty	3.598866852	Tolerant
+L-B-1	2	BP	Liberty	1.307257475	Tolerant
+L-B-2	2	BP	Liberty	1.368329589	Tolerant
+L-B-3	2	BP	Liberty	1.53943325	Tolerant
+L-M-1	2	Mock	Liberty	0.426270718	Tolerant
+L-M-2	2	Mock	Liberty	0.616863617	Tolerant
+L-M-3	2	Mock	Liberty	1.956865664	Tolerant
+P-A-1	2	ASM	Pink Lady	24.48808475	Susceptible
+P-A-2	2	ASM	Pink Lady	2.828558495	Susceptible
+P-A-3	2	ASM	Pink Lady	14.35774264	Susceptible
+P-B-1	2	BP	Pink Lady	4.316024799	Susceptible
+P-B-2	2	BP	Pink Lady	3.171480872	Susceptible
+P-B-3	2	BP	Pink Lady	5.493199616	Susceptible
+P-M-1	2	Mock	Pink Lady	1.348340205	Susceptible
+P-M-2	2	Mock	Pink Lady	0.733151794	Susceptible
+P-M-3	2	Mock	Pink Lady	0.918508003	Susceptible
+E-A-1	2	ASM	Enterprise	1.332319977	Tolerant
+E-A-2	2	ASM	Enterprise	0.58277856	Tolerant
+E-A-3	2	ASM	Enterprise	0.443016451	Tolerant
+E-B-1	2	BP	Enterprise	0.744516778	Tolerant
+E-B-2	2	BP	Enterprise	0.555161325	Tolerant
+E-B-3	2	BP	Enterprise	0.497716968	Tolerant
+E-M-1	2	Mock	Enterprise	0.625949473	Tolerant
+E-M-2	2	Mock	Enterprise	0.260717183	Tolerant
+E-M-3	2	Mock	Enterprise	2.113333342	Tolerant
+G-A-1	2	ASM	Gala	12.58028266	Susceptible
+G-A-2	2	ASM	Gala	10.08994985	Susceptible
+G-A-3	2	ASM	Gala	15.26500512	Susceptible
+G-B-1	2	BP	Gala	3.286720704	Susceptible
+G-B-2	2	BP	Gala	6.154170854	Susceptible
+G-B-3	2	BP	Gala	4.755737063	Susceptible
+G-M-1	2	Mock	Gala	2.188012946	Susceptible
+G-M-2	2	Mock	Gala	0.513383367	Susceptible
+G-M-3	2	Mock	Gala	0.298603689	Susceptible
+I-A-1	2	ASM	Ida Red	10.53299551	Susceptible
+I-A-2	2	ASM	Ida Red	28.57589335	Susceptible
+I-A-3	2	ASM	Ida Red	8.379373566	Susceptible
+I-B-1	2	BP	Ida Red	5.344990483	Susceptible
+I-B-2	2	BP	Ida Red	8.81841808	Susceptible
+I-B-3	2	BP	Ida Red	6.157465786	Susceptible
+I-M-1	2	Mock	Ida Red	1.513535425	Susceptible
+I-M-2	2	Mock	Ida Red	0.736976847	Susceptible
+I-M-3	2	Mock	Ida Red	0.749487726	Susceptible
+N-A-1	2	ASM	NY-35	0.196106201	Tolerant
+N-A-2	2	ASM	NY-35	0.002899176	Tolerant
+N-A-3	2	ASM	NY-35	2.02566686	Tolerant
+N-B-1	2	BP	NY-35	0.112666264	Tolerant
+N-B-2	2	BP	NY-35	0.441756194	Tolerant
+N-B-3	2	BP	NY-35	0.311846601	Tolerant
+N-M-1	2	Mock	NY-35	2.832345657	Tolerant
+N-M-2	2	Mock	NY-35	0.108501401	Tolerant
+N-M-3	2	Mock	NY-35	0.059152944	Tolerant
+L-A-1	4_NoEa	ASM	Liberty	1.915480929	Tolerant
+L-A-2	4_NoEa	ASM	Liberty	0.424343466	Tolerant
+L-A-3	4_NoEa	ASM	Liberty	1.053224877	Tolerant
+L-B-1	4_NoEa	BP	Liberty	2.819966421	Tolerant
+L-B-2	4_NoEa	BP	Liberty	2.018856903	Tolerant
+L-B-3	4_NoEa	BP	Liberty	2.783662092	Tolerant
+L-M-1	4_NoEa	Mock	Liberty	0.934254155	Tolerant
+L-M-2	4_NoEa	Mock	Liberty	0.814980547	Tolerant
+L-M-3	4_NoEa	Mock	Liberty	1.250765299	Tolerant
+P-A-1	4_NoEa	ASM	Pink Lady	5.519217713	Susceptible
+P-A-2	4_NoEa	ASM	Pink Lady	3.433865163	Susceptible
+P-A-3	4_NoEa	ASM	Pink Lady	10.15984272	Susceptible
+P-B-1	4_NoEa	BP	Pink Lady	13.43925746	Susceptible
+P-B-2	4_NoEa	BP	Pink Lady	20.48238382	Susceptible
+P-B-3	4_NoEa	BP	Pink Lady	62.24635716	Susceptible
+P-M-1	4_NoEa	Mock	Pink Lady	2.028878299	Susceptible
+P-M-2	4_NoEa	Mock	Pink Lady	0.826562751	Susceptible
+P-M-3	4_NoEa	Mock	Pink Lady	0.144558949	Susceptible
+E-A-1	4_NoEa	ASM	Enterprise	0.942656219	Tolerant
+E-A-2	4_NoEa	ASM	Enterprise	0.413451404	Tolerant
+E-A-3	4_NoEa	ASM	Enterprise	0.622318854	Tolerant
+E-B-1	4_NoEa	BP	Enterprise	0.09307303	Tolerant
+E-B-2	4_NoEa	BP	Enterprise	0.995088974	Tolerant
+E-B-3	4_NoEa	BP	Enterprise	0.242263741	Tolerant
+E-M-1	4_NoEa	Mock	Enterprise	1.406440057	Tolerant
+E-M-2	4_NoEa	Mock	Enterprise	0.293066798	Tolerant
+E-M-3	4_NoEa	Mock	Enterprise	1.300493169	Tolerant
+I-A-1	4_NoEa	ASM	Ida Red	3.842353501	Susceptible
+I-A-2	4_NoEa	ASM	Ida Red	8.84219236	Susceptible
+I-A-3	4_NoEa	ASM	Ida Red	4.691402768	Susceptible
+I-B-1	4_NoEa	BP	Ida Red	0.379874295	Susceptible
+I-B-2	4_NoEa	BP	Ida Red	0.605883782	Susceptible
+I-B-3	4_NoEa	BP	Ida Red	1.466539759	Susceptible
+I-M-1	4_NoEa	Mock	Ida Red	0.5006743	Susceptible
+I-M-2	4_NoEa	Mock	Ida Red	0.419353378	Susceptible
+I-M-3	4_NoEa	Mock	Ida Red	2.079972324	Susceptible
+G-A-1	4_NoEa	ASM	Gala	3.551399909	Susceptible
+G-A-2	4_NoEa	ASM	Gala	4.914203733	Susceptible
+G-A-3	4_NoEa	ASM	Gala	3.613951994	Susceptible
+G-B-1	4_NoEa	BP	Gala	4.372030897	Susceptible
+G-B-2	4_NoEa	BP	Gala	3.647053045	Susceptible
+G-B-3	4_NoEa	BP	Gala	2.889681979	Susceptible
+G-M-1	4_NoEa	Mock	Gala	2.190148935	Susceptible
+G-M-2	4_NoEa	Mock	Gala	0.480231669	Susceptible
+G-M-3	4_NoEa	Mock	Gala	0.329619394	Susceptible
+N-A-1	4_NoEa	ASM	NY-35	0.811789833	Tolerant
+N-A-2	4_NoEa	ASM	NY-35	1.242579676	Tolerant
+N-A-3	4_NoEa	ASM	NY-35	2.144022736	Tolerant
+N-B-1	4_NoEa	BP	NY-35	0.522549073	Tolerant
+N-B-2	4_NoEa	BP	NY-35	1.086427375	Tolerant
+N-B-3	4_NoEa	BP	NY-35	0.305409886	Tolerant
+N-M-1	4_NoEa	Mock	NY-35	0.202501321	Tolerant
+N-M-2	4_NoEa	Mock	NY-35	1.642896662	Tolerant
+N-M-3	4_NoEa	Mock	NY-35	1.154602016	Tolerant
+G-A-1	4_WithEa	ASM	Gala	4.758535549	Susceptible
+G-A-2	4_WithEa	ASM	Gala	3.205429434	Susceptible
+G-A-3	4_WithEa	ASM	Gala	3.707682351	Susceptible
+G-B-1	4_WithEa	BP	Gala	4.171359487	Susceptible
+G-B-2	4_WithEa	BP	Gala	0.570586552	Susceptible
+G-B-3	4_WithEa	BP	Gala	1.97317327	Susceptible
+G-M-1	4_WithEa	Mock	Gala	1.094686412	Susceptible
+G-M-2	4_WithEa	Mock	Gala	0.175618611	Susceptible
+G-M-3	4_WithEa	Mock	Gala	1.729694978	Susceptible
+L-A-1	4_WithEa	ASM	Liberty	1.086354105	Tolerant
+L-A-2	4_WithEa	ASM	Liberty	0.546955148	Tolerant
+L-A-3	4_WithEa	ASM	Liberty	1.669590663	Tolerant
+L-B-1	4_WithEa	BP	Liberty	1.413718067	Tolerant
+L-B-2	4_WithEa	BP	Liberty	3.529574902	Tolerant
+L-B-3	4_WithEa	BP	Liberty	1.443423289	Tolerant
+L-M-1	4_WithEa	Mock	Liberty	0.297197614	Tolerant
+L-M-2	4_WithEa	Mock	Liberty	0.325221477	Tolerant
+L-M-3	4_WithEa	Mock	Liberty	2.37758091	Tolerant
+E-A-1	4_WithEa	ASM	Enterprise	1.725323696	Tolerant
+E-A-2	4_WithEa	ASM	Enterprise	1.196861163	Tolerant
+E-A-3	4_WithEa	ASM	Enterprise	3.544628395	Tolerant
+E-B-1	4_WithEa	BP	Enterprise	2.317256255	Tolerant
+E-B-2	4_WithEa	BP	Enterprise	0.280165325	Tolerant
+E-B-3	4_WithEa	BP	Enterprise	0.204558111	Tolerant
+E-M-1	4_WithEa	Mock	Enterprise	0.147847089	Tolerant
+E-M-2	4_WithEa	Mock	Enterprise	2.514830949	Tolerant
+E-M-3	4_WithEa	Mock	Enterprise	0.33732196	Tolerant
+I-A-1	4_WithEa	ASM	Ida Red	0.048762419	Susceptible
+I-A-2	4_WithEa	ASM	Ida Red	0.343718328	Susceptible
+I-A-3	4_WithEa	ASM	Ida Red	0.177670929	Susceptible
+I-B-1	4_WithEa	BP	Ida Red	0.144236624	Susceptible
+I-B-2	4_WithEa	BP	Ida Red	4.577381909	Susceptible
+I-B-3	4_WithEa	BP	Ida Red	0.268488481	Susceptible
+I-M-1	4_WithEa	Mock	Ida Red	0.285969786	Susceptible
+I-M-2	4_WithEa	Mock	Ida Red	1.165280382	Susceptible
+I-M-3	4_WithEa	Mock	Ida Red	1.548749831	Susceptible
+N-A-1	4_WithEa	ASM	NY-35	7.375032931	Tolerant
+N-A-2	4_WithEa	ASM	NY-35	0.815039301	Tolerant
+N-A-3	4_WithEa	ASM	NY-35	0.044376452	Tolerant
+N-B-1	4_WithEa	BP	NY-35	0.345041233	Tolerant
+N-B-2	4_WithEa	BP	NY-35	0.380090388	Tolerant
+N-B-3	4_WithEa	BP	NY-35	0.208044979	Tolerant
+N-M-1	4_WithEa	Mock	NY-35	0.666221461	Tolerant
+N-M-2	4_WithEa	Mock	NY-35	1.976938492	Tolerant
+N-M-3	4_WithEa	Mock	NY-35	0.356840047	Tolerant
+P-A-1	4_WithEa	ASM	Pink Lady	0.975844632	Susceptible
+P-A-2	4_WithEa	ASM	Pink Lady	1.998774365	Susceptible
+P-A-3	4_WithEa	ASM	Pink Lady	14.55499324	Susceptible
+P-B-1	4_WithEa	BP	Pink Lady	0.054040413	Susceptible
+P-B-2	4_WithEa	BP	Pink Lady	0.230989706	Susceptible
+P-B-3	4_WithEa	BP	Pink Lady	0.100798176	Susceptible
+P-M-1	4_WithEa	Mock	Pink Lady	0.047661702	Susceptible
+P-M-2	4_WithEa	Mock	Pink Lady	0.153178183	Susceptible
+P-M-3	4_WithEa	Mock	Pink Lady	2.799160115	Susceptible
